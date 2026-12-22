@@ -899,6 +899,7 @@ The following rules are provided in the `validation` package:
 * `Empty`: checks if a value is empty. nil pointers are considered valid.
 * `Skip`: this is a special rule used to indicate that all rules following it should be skipped (including the nested ones).
 * `MultipleOf`: checks if the value is a multiple of the specified range.
+  Empty values are considered valid.
 * `Each(rules ...Rule)`: checks the elements within an iterable (map/slice/array) with other rules.
 * `When(condition, rules ...Rule)`: validates with the specified rules only when the condition is true.
 * `Else(rules ...Rule)`: must be used with `When(condition, rules ...Rule)`, validates with the specified rules only when the condition is false.
